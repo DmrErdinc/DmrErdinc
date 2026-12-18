@@ -1,160 +1,89 @@
+<h1 align="center">Erdinç Demir</h1>
+<p align="center"><strong>Computer Engineer | AI & Computer Vision | Data Science | Full-Stack Development</strong></p>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=ERDİNÇ&fontAlign=50&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Automation%20%7C%20Web%20%7C%20Data%20Projects&descAlign=50&descAlignY=58&animation=fadeIn" alt="header" />
+  <a href="https://www.edsoftwaree.com/">Portfolio · ED Software</a> ·
+  <a href="mailto:eraydemir300@gmail.com">Email</a> ·
+  <a href="https://github.com/DmrErdinc?tab=repositories">Repositories</a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Merhaba%2C+ben+Erdin%C3%A7.;Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim.;Python+%7C+TypeScript+%7C+C%23+%7C+PHP;Automation%2C+Web+ve+Data+odakl%C4%B1+projeler+geli%C5%9Ftiriyorum.;Ger%C3%A7ek+problemleri+%C3%A7%C3%B6zen+uygulanabilir+sistemler+%C3%BCretiyorum." alt="Typing SVG" />
-</p>
+## About me
 
-<p align="center">
-  <a href="https://github.com/DmrErdinc">
-    <img src="https://img.shields.io/badge/GitHub-DmrErdinc-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://dmrerdinc.com/">
-    <img src="https://img.shields.io/badge/Website-dmrerdinc.com-6d28d9?style=for-the-badge" />
-  </a>
-  <a href="mailto:eraydemir300@gmail.com">
-    <img src="https://img.shields.io/badge/E--posta-İletişim-e11d48?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://x.com/dmrerdincc">
-    <img src="https://img.shields.io/badge/X-@dmrerdincc-111111?style=for-the-badge&logo=x" />
-  </a>
-</p>
+I am a Computer Engineering graduate (Van Yüzüncü Yıl University, 2026). I develop computer vision applications, machine learning and data analysis projects, backend APIs, and business-oriented full-stack software. Through ED Software, I have also worked on independent client projects involving e-commerce, content management and inventory systems.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DmrErdinc&label=Profil+Görüntüleme&color=7c3aed&style=for-the-badge" alt="Profil görüntüleme" />
-</p>
+I am particularly interested in early-career opportunities in AI engineering, computer vision, data analytics and software development.
 
----
+> Bilgisayar mühendisliği mezunuyum. Yapay zekâ, görüntü işleme, veri analizi, backend ve gerçek işletme ihtiyaçlarına yönelik yazılım çözümleri geliştiriyorum.
 
-## 👋 Hakkımda
+## Featured projects
 
-Ben Erdinç.  
-Bilgisayar Mühendisliği öğrencisiyim ve ağırlıklı olarak:
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [**SAĞ SALİM — PPE Detection**](https://github.com/DmrErdinc/Santiye-Denetim-Gorsel-isleme) | Detects personal protective equipment and safety violations in images, videos and live camera feeds; provides a web interface and inference API. | Python, YOLO, OpenCV, FastAPI |
+| [**TCMB — Exchange Rate Machine Learning**](https://github.com/DmrErdinc/tcmb-machine-learning) | Time-series regression and classification using nine central bank data sources, feature engineering, chronological evaluation and an interactive dashboard. | Python, scikit-learn, Streamlit |
+| [**HİERA — E-commerce Platform**](https://github.com/DmrErdinc/E-Ticaret2) | Product variants, cart, payment integration, order management, coupons, administrative reporting and content management. | Next.js, TypeScript, Prisma, PostgreSQL, Docker |
+| [**Inventory & POS Management**](https://github.com/DmrErdinc/Stok-Takip-Programi) | Barcode-assisted sales, inventory movements, returns, critical stock alerts, role-based access and reporting. | Next.js, NestJS, Prisma, SQLite |
+| [**LibroNet — Library Management**](https://github.com/DmrErdinc/Kutuphane-Otomasyonu) | Web API and MVC application for books, copies, loans and reporting, with database procedures and role-based access. | C#, ASP.NET Core 8, EF Core, SQL |
+| [**Weather Analytics Dashboard**](https://github.com/DmrErdinc/Python-Hava-Durumu-Veri-Bilimi) | Weather API integration, data visualizations, PDF reporting and email automation. | Python, pandas, Matplotlib, Streamlit |
 
-- 🤖 **otomasyon sistemleri**
-- 🌐 **web tabanlı yönetim panelleri**
-- 📊 **veri analizi ve makine öğrenmesi**
-- 💻 **masaüstü uygulamalar**
-- 🧩 **gerçek hayata dokunan yazılım çözümleri**
+## AI, data science & automation
 
-üzerine projeler geliştiriyorum.
+| Repository | Focus |
+| --- | --- |
+| [Film Recommendation](https://github.com/DmrErdinc/FilmTavsiyeVeriBilimi) | MovieLens; TF-IDF, cosine similarity and SVD-based recommendation approaches |
+| [Crypto Data Analysis](https://github.com/DmrErdinc/KriptoVeriBilimi) | Market data, LSTM experiments, visualization and price alerts |
+| [Price Monitoring Bot](https://github.com/DmrErdinc/fiyat-takip-botu-Selenium) | Browser automation for price monitoring |
+| [Listing Search Bot](https://github.com/DmrErdinc/ilan-Tarama-Botu-Selenium) | Selenium-based listing search and data collection |
 
-Kod yazarken sadece çalışan bir şey değil,  
-**kullanışlı, geliştirilebilir ve gerçek ihtiyaca hitap eden sistemler** üretmeyi seviyorum.
+## Web applications & business systems
 
----
+| Repository | Focus |
+| --- | --- |
+| [ESAMİR Interior & Carpet](https://github.com/DmrErdinc/esamir-hali-web-site) | Product catalog, content management, filtering, SEO and Docker-based deployment |
+| [QR Menu Pro](https://github.com/DmrErdinc/qrmenu) | Multi-business menu management using Next.js, Prisma and PostgreSQL |
+| [QR Menu — Express](https://github.com/DmrErdinc/qrmenu3) | Express-based digital menu and admin interface |
+| [QR Menu — PHP](https://github.com/DmrErdinc/QR-Menu) | PHP/MySQL menu and management panel |
+| [Organization CMS — Next.js](https://github.com/DmrErdinc/dernek-web-site) | Content management, events, media and administrative tools |
+| [Organization CMS — PHP](https://github.com/DmrErdinc/STK-WEB-SITE-PHP) | PHP/MySQL content management for shared hosting |
+| [Frontend Theme](https://github.com/DmrErdinc/FrontEnd-Theme) · [E-commerce Theme](https://github.com/DmrErdinc/FrontEnd-Theme-E-Commerce) | Frontend practice and interface projects |
 
-## 🚀 Şu An Odaklandığım Alanlar
+## Additional portfolio work
 
-- TypeScript tabanlı modern web projeleri
-- Yönetim paneli ve işletme yazılımları
-- Python ile veri analizi ve otomasyon
-- C# / WinForms ile masaüstü çözümleri
-- Docker destekli kurulum ve yayınlama yapıları
+These projects are described separately from public source repositories. Source code is not linked here.
 
----
+| Project | Scope |
+| --- | --- |
+| **Fall Detection — YOLOv9 + LSTM** | Academic video-based fall detection project combining object detection and temporal sequence modelling; Python and FastAPI. |
+| **Hieracoo — PHP implementation** | E-commerce development using PHP, MySQL and PDO; product variants, stock, orders and payment methods. |
+| **Karahanlı Group** | Responsive corporate website with an editable content management panel. |
 
-## 🧰 Teknolojiler
+More client work: [ED Software portfolio](https://www.edsoftwaree.com/).
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,cs,php,html,css,tailwind,nextjs,nodejs,nestjs,prisma,mysql,postgresql,git,github,docker,vscode,arduino" />
-</p>
+## Robotics & earlier software projects
 
----
+- [Arduino Spider Robot](https://github.com/DmrErdinc/Arduino-r-mcek-Robot) — Bluetooth-controlled robot, Arduino and Android controller.
+- [Arduino experiments](https://github.com/DmrErdinc/Arduino) — embedded systems practice.
+- C# Windows Forms: [Hospital](https://github.com/DmrErdinc/HastaneOtomasyonuC-Form), [Cafe](https://github.com/DmrErdinc/Kafe_Otomasyonu_CForm), [Sports facility](https://github.com/DmrErdinc/hali_saha_otomasyonu_CForm), [BMI](https://github.com/DmrErdinc/Vucut-Kitle-indeksi).
+- Earlier practice: [WinForms examples](https://github.com/DmrErdinc/C-Form-Sirayla-ornekler), [Space game](https://github.com/DmrErdinc/Uzay-Savaslar-C-FORM), [Blackjack](https://github.com/DmrErdinc/BlackJack-C-FORM).
 
-## ⭐ Öne Çıkan Projeler
+## Technical toolkit
 
-### 🌐 Web ve İşletme Çözümleri
-- **[Stok-Takip-Programi](https://github.com/DmrErdinc/Stok-Takip-Programi)**  
-  Stok yönetimi, satış süreçleri, raporlama ve kullanıcı rolleri içeren modern işletme uygulaması.
+| Area | Technologies |
+| --- | --- |
+| AI & computer vision | Python, Ultralytics YOLO, OpenCV, LSTM, TensorFlow |
+| Data analytics & visualization | SQL, pandas, NumPy, scikit-learn, Matplotlib, Streamlit |
+| Backend & APIs | FastAPI, ASP.NET Core, NestJS, Node.js, PHP |
+| Frontend | TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| Databases & ORM | PostgreSQL, MySQL, SQL Server, SQLite, Prisma, Entity Framework Core, PDO |
+| Development & deployment | Git, GitHub, Docker, REST APIs, Selenium, Arduino |
 
-- **[qrmenu](https://github.com/DmrErdinc/qrmenu)**  
-  Çoklu işletme desteği, admin paneli ve responsive yapı içeren dijital QR menü sistemi.
+## Education & professional development
 
-- **[STK-WEB-SITE-PHP](https://github.com/DmrErdinc/STK-WEB-SITE-PHP)**  
-  Yönetim panelli, mobil uyumlu ve kurumsal yapıda geliştirilen web sitesi projesi.
+**B.Sc. in Computer Engineering** — Van Yüzüncü Yıl University, 2026
 
----
+Selected training: YOLOv11 computer vision, Introduction to Data Science, Applied SQL, Object-Oriented Programming, and AI Agent Development.
 
-### 📊 Veri Bilimi ve Makine Öğrenmesi
-- **[tcmb-machine-learning](https://github.com/DmrErdinc/tcmb-machine-learning)**  
-  TCMB verileriyle USD/TRY tahmini ve veri bilimi odaklı analiz çalışması.
-
-- **[KriptoVeriBilimi](https://github.com/DmrErdinc/KriptoVeriBilimi)**  
-  Kripto veri analizi, fiyat izleme, alarm ve tahminleme bileşenleri içeren Python projesi.
-
-- **[FilmTavsiyeVeriBilimi](https://github.com/DmrErdinc/FilmTavsiyeVeriBilimi)**  
-  İçerik tabanlı ve işbirlikçi filtreleme yaklaşımıyla geliştirilmiş film öneri sistemi.
-
-- **[Python-Hava-Durumu-Veri-Bilimi](https://github.com/DmrErdinc/Python-Hava-Durumu-Veri-Bilimi)**  
-  Hava durumu verilerini analiz eden ve görselleştiren veri odaklı uygulama.
+Current focus: applied machine learning, model evaluation, SQL analytics, data visualization and reproducible software projects.
 
 ---
 
-### 🤖 Otomasyon Projeleri
-- **[ilan-Tarama-Botu-Selenium](https://github.com/DmrErdinc/ilan-Tarama-Botu-Selenium)**  
-  İlan sitelerinde filtreli arama ve veri toplama yapan Selenium otomasyonu.
-
-- **[fiyat-takip-botu-Selenium](https://github.com/DmrErdinc/fiyat-takip-botu-Selenium)**  
-  Ürün fiyat değişimlerini izlemeye yönelik otomasyon çözümü.
-
----
-
-### 💻 Masaüstü Uygulamalar
-- **[Kutuphane-Otomasyonu](https://github.com/DmrErdinc/Kutuphane-Otomasyonu)**  
-  Kütüphane kayıt ve yönetim süreçlerini dijitalleştiren uygulama.
-
-- **[HastaneOtomasyonuC-Form](https://github.com/DmrErdinc/HastaneOtomasyonuC-Form)**  
-  Hasta, doktor ve randevu süreçlerini yöneten Windows Forms projesi.
-
-- **[Kafe_Otomasyonu_CForm](https://github.com/DmrErdinc/Kafe_Otomasyonu_CForm)**  
-  Kafe işletmeleri için geliştirilen temel otomasyon sistemi.
-
----
-
-### 🔧 Donanım ve Denemeler
-- **[Arduino-r-mcek-Robot](https://github.com/DmrErdinc/Arduino-r-mcek-Robot)**  
-  Arduino tabanlı örümcek robot projesi.
-
-- **[Arduino](https://github.com/DmrErdinc/Arduino)**  
-  Arduino ve gömülü sistem denemeleri.
-
----
-
-## 📈 GitHub İstatistikleri
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DmrErdinc&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DmrErdinc&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DmrErdinc&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🎯 Hedefim
-
-Web, masaüstü, otomasyon ve veri odaklı projelerde kendimi sürekli geliştirerek;  
-**kullanılabilir, sürdürülebilir ve gerçek problemlere çözüm sunan yazılımlar** üretmek.
-
-Bir projede benim için en önemli şey:  
-**“gösterişli olması değil, işe yaraması.”**  
-Ama ikisi birden olursa da kimse hayır demez. 😄
-
----
-
-## 📫 Bana Ulaş
-
-- 📧 **E-posta:** [eraydemir300@gmail.com](mailto:eraydemir300@gmail.com)
-- 🌐 **Website:** [dmrerdinc.com](https://dmrerdinc.com/)
-- 💻 **GitHub:** [github.com/DmrErdinc](https://github.com/DmrErdinc)
-- 🐦 **X:** [@dmrerdincc](https://x.com/dmrerdincc)
-
----
-
-<p align="center">
-  <b>Profilime uğradıysan bir repo yıldızı bırakmayı unutma ⭐</b>
-</p>
+<p align="center"><a href="https://www.edsoftwaree.com/">Portfolio</a> · <a href="mailto:eraydemir300@gmail.com">Get in touch</a> · <a href="https://github.com/DmrErdinc?tab=repositories">Explore all repositories</a></p>
