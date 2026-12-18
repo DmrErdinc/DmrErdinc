@@ -48,13 +48,13 @@ I am particularly interested in early-career opportunities in AI engineering, co
 
 ## Additional portfolio work
 
-These projects are described separately from public source repositories. Source code is not linked here.
+These projects are documented as portfolio case studies; original source code is not published here.
 
 | Project | Scope |
 | --- | --- |
-| **Fall Detection — YOLOv9 + LSTM** | Academic video-based fall detection project combining object detection and temporal sequence modelling; Python and FastAPI. |
-| **Hieracoo — PHP implementation** | E-commerce development using PHP, MySQL and PDO; product variants, stock, orders and payment methods. |
-| **Karahanlı Group** | Responsive corporate website with an editable content management panel. |
+| [**Fall Detection — YOLOv9 + LSTM**](projects/fall-detection.md) | Academic video-based fall detection project combining object detection and temporal sequence modelling; Python and FastAPI. |
+| [**Hieracoo — PHP implementation**](projects/client-work.md#hieracoo--php-e-commerce) | E-commerce development using PHP, MySQL and PDO; product variants, stock, orders and payment methods. |
+| [**Karahanlı Group**](projects/client-work.md#karahanlı-group--corporate-website) | Responsive corporate website with an editable content management panel. |
 
 More client work: [ED Software portfolio](https://www.edsoftwaree.com/).
 
